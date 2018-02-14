@@ -12,6 +12,7 @@ Point your browser to your IP and port
 http://localhost:3000
 
 you should see something like this:
+
 ![main screen](https://github.com/asnicool/RAP/blob/master/rap.png?raw=true)
 
 On an iThing, you can bookmark the page to have it almost look like an app.
